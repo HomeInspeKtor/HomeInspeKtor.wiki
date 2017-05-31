@@ -1,0 +1,16 @@
+![](https://68.media.tumblr.com/be9abf25f27ae84e0c17f8cbd02cfc83/tumblr_inline_oqt57zxkze1um3ejn_540.png)
+Buying a property in a city like Bangalore can be a dream for anyone. Bangalore is actually one of the most expensive of all the cities of India. So it is quite obvious that you will need to have a good amount savings to invest. There are various brokers online that can aid you with your hunt for a house or a flat or any [real estate property](https://www.homeinspektor.com/in/#landing). But while you are opting to put a good deal of money on a property in Bangalore, you should also be very aware and alert of the various problems that you might come across during this course of investment, and all the consequences of failing to inspect the property with due diligence. So let us go through a to-do list before you start on your journey to explore new places to buy:
+
+	[Inspection of home](https://www.homeinspektor.com/in/#landing) or any such [property in Bangalore](https://www.homeinspektor.com/in/#landing) or any other city as well is a thing that you should do a research upon. How to do an inspection while buying a new home? What points to keep in mind? And what can be the consequences and fixes for a fault in the property? All such points should be kept in mind. So thus the first step is to make a research. The research should also be upon authentic sellers in the market and the price trend in real estates.
+
+	Look for the availability of transport. It is the second most important thing to know before you start sailing to buy a new home. At which locality you want to shift and whether it will be easy for you to commute, should me the questions for which you must have an answer.
+
+	While you step in a house or any place, look for the space it can give and whether that would be sufficient to you. Look for cracks and leaks on the walls or the ceilings, from both, the interior and exterior sides. Also check for potential leakages from damages in the property.
+ 
+	The next step is to check the smooth availability of water in the place. Observe if the water pressure is fine. 
+
+	Check for the plumbing and electricity system. The plumbing and wiring are other very important aspects to keep in mind. Also see if there is proper functional drainage line.
+
+For the checking the smoothness of all the above mentioned points, [Inspection of Home in Bangalore](https://www.homeinspektor.com/in/#landing) is a very essential aspect. [New Home inspection](https://www.homeinspektor.com/in/#landing) is not an easy job at all and only and expert can help you the best way in knowing the possible maintenance costs and consequences of some fault, leaks and cracks in the property. 
+
+There are various [Home inspection service](https://www.homeinspektor.com/in/#landing) that are available online or otherwise, to guide you with your property buying. [Inspection services in Bangalore](https://www.homeinspektor.com/in/#landing) are easy to avail, quick and dependable. So to be sure about a place before buying, do a good research or simply take help of home inspection services in Bangalore. Home inspection service and taking guidance of such experts is rather a new but a very useful that has come up concept in India.
